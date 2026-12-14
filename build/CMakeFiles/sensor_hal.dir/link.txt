@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsensor_hal.a CMakeFiles/sensor_hal.dir/src/bme280.c.o CMakeFiles/sensor_hal.dir/src/sensor_bus.c.o
+/usr/bin/ranlib libsensor_hal.a

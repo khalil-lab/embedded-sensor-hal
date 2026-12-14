@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/test_bme280.dir/link.d CMakeFiles/test_bme280.dir/tests/test_bme280.c.o CMakeFiles/test_bme280.dir/tests/test_main.c.o -o test_bme280  libsensor_hal.a

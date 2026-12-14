@@ -1,0 +1,35 @@
+Start testing: Dec 14 16:03 CET
+----------------------------------------------------------
+1/1 Testing: bme280
+1/1 Test: bme280
+Command: "/tmp/embedded-sensor-hal/build/test_bme280"
+Directory: /tmp/embedded-sensor-hal/build
+"bme280" start time: Dec 14 16:03 CET
+Output:
+----------------------------------------------------------
+ok: init returns ok
+ok: init sets initialized
+ok: calib dig_T1
+ok: calib dig_T2
+ok: calib dig_T3
+ok: configure returns ok
+ok: ctrl_hum written
+ok: config written (filter)
+ok: ctrl_meas written
+ok: read_sample returns ok
+ok: temperature ~25.08C
+ok: pressure ~100653Pa
+ok: humidity is non-zero
+ok: init null dev
+ok: read null out
+ok: wrong chip id rejected
+ALL TESTS PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"bme280" end time: Dec 14 16:03 CET
+"bme280" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 14 16:03 CET

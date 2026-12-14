@@ -1,0 +1,5 @@
+/tmp/embedded-sensor-hal/build/CMakeFiles/sensor_hal.dir
+/tmp/embedded-sensor-hal/build/CMakeFiles/test_bme280.dir
+/tmp/embedded-sensor-hal/build/CMakeFiles/test.dir
+/tmp/embedded-sensor-hal/build/CMakeFiles/edit_cache.dir
+/tmp/embedded-sensor-hal/build/CMakeFiles/rebuild_cache.dir
